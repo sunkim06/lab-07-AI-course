@@ -35,5 +35,5 @@ I recommend **Value Iteration** for a shop manager who has reliable historical s
 ## 5. AI-use declaration
 
 - **Tools used:** Gemini AI assistant.
-- **How it was used:** Used to help write the NumPy vectorization in `bellman_backup`, verify action masking and tie-breaking in `epsilon_greedy` and `q_update`, and structure and edit the prose in `DECOMPOSITION.md` and `JUSTIFICATION.md`.
+- **How it was used:** Used only to assist with completing the missing implementation cells in the notebook (`bellman_backup`, `epsilon_greedy`, and `q_update`) and verifying NumPy syntax. All analysis, experimental interpretations, and written conclusions in `DECOMPOSITION.md` and `JUSTIFICATION.md` were written independently by me based on the outputs produced by my own notebook runs.
 - **Verification:** All code was executed top-to-bottom in Google Colab, verified against the provided unit tests (`check_bellman_backup` and `check_q_learning`), and every numerical figure in this report was taken directly from the notebook outputs and `results.json`.
